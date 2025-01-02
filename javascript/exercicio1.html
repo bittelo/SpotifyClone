@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiro JavaScript</title>
+    <style>
+        body{
+            background-color: rgb(88, 37, 37);
+            color: white;
+            font: normal 20pt Poppins;
+        }
+        
+        h1{
+
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>
+        Olá mundo!
+    </h1>
+    
+        <p>
+            Melhando a velocidade que o código aparece na tela!
+
+        </p> 
+        <br>
+        <p>
+            Se liga nessas funcionalidades!
+
+        </p> 
+        <br>
+        <p>
+            Quebra de Linha
+
+        </p> 
+    
+        <strong>Negrito</strong>  <br>
+        
+        <br>
+
+        <div id = "msg"> Clique em mim</div>
+    
+
+    <script>
+       
+  var nome = window.prompt('Qual é seu nome?');
+
+  var p1 = window.document.getElementsByTagName('p')[1]
+  
+  
+  
+  document.write(`Olá, <strong> ${nome}! </strong> Seu nome tem ${nome.length} letras <br>`); 
+  document.write(`Seu nome em maiusculas:  ${nome.toUpperCase()} <br>`)
+  document.write (`Seu nome em minusculas:  ${nome.toLowerCase()} <br>`)
+
+  window.document.write('Pegando a mensagem lá de cima por TAG: <br> ' + p1.innerText) 
+
+  var d = window.document.getElementById('msg')
+
+  d.style.background = 'black'
+  d.innerText = 'Estou aguardando..'
+  
+  
+  
+    </script>
+</body>
+</html>
