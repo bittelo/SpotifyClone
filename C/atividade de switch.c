@@ -3,11 +3,11 @@
 int num;
 char telefone [11], nome, endereco, email, nomepai, nomemae;
 main(void){
-	setlocale(LC_ALL,"Portuguese");
+setlocale(LC_ALL,"Portuguese");
 	printf("Escolha um curso: \n (1) ADS \n (2) E.S \n (3) C.C \n");
-	scanf("%i", &num);
-	fflush(stdin);
-	system("cls");
+		scanf("%i", &num);
+		fflush(stdin);
+			system("cls");
 	
 	switch(num){
 		case 1:
